@@ -1,0 +1,99 @@
+/* Warna Aksen Pink */
+:root {
+    --color-primary: #ff7d9e; 
+    --color-secondary: #fce7f2; 
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(238, 144, 180);
+    line-height: 1.5;
+    font-size: 16px;
+    margin: 0;
+    padding: 20px;
+}
+
+
+.cv-container{
+    background-color: white;
+    width: 90%;
+    max-width: 900px;
+    padding: 20px;
+    margin: 30px auto;
+}
+
+h1{
+    color: #000;
+}
+
+h2{
+    color: (var(--color-primary));
+    margin-top: 10px;
+    padding-bottom: 5px;
+    font-size: 18px;
+    text-transform: uppercase;
+    border-bottom: 3px solid var(--color-primary);
+}
+
+.header-section{
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+.header-content{
+    display: flex;
+    padding: 15px 0;
+    width: 100%;
+    gap: 20px;
+}
+
+.foto-profil img{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 3px solid var(--color-primary);
+    object-fit: cover;
+}
+
+.slogan-cv
+{
+    text-align: ;
+}
+
+.main-content
+{
+    display: flex;
+}
+
+.kiri-pengalaman
+{
+    width: 70%;
+    padding-left: 20px;
+    margin-right: 10px;
+}
+
+.kanan-skill
+{
+    width: 30%;
+    background-color: var(--color-secondary);
+    padding: 20px;
+}
+
+.kanan-skill
+{
+    color: 
+}
+
+.video-section
+{
+    margin-top: 30px;
+}
+
+footer
+{
+    text-align: center;
+    background-color: var(--color-secondary);
+    padding: 10px 10px;
+    margin-top: 20px;
+}
